@@ -1,0 +1,7 @@
+services:
+  forecast-frontend:
+    build: .
+    container_name: forecast-frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8112:80"
